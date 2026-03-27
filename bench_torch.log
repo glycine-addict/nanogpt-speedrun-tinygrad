@@ -1,0 +1,26 @@
+torch baseline | device=cuda
+model params: 152.8M
+loading data...
+  1.00B train, 100.0M val tokens
+compiling with torch.compile...
+
+starting training for 150 steps...
+W0327 14:12:39.109000 135126078977600 torch/fx/experimental/symbolic_shapes.py:4449] [0/0] rindex is not in var_ranges, defaulting to unknown range.
+step    0 | loss 10.8279 | lr 1.000 | 1612 tok/s | 20326ms
+step   10 | loss 7.6737 | lr 1.000 | 331473 tok/s | 99ms
+step   20 | loss 6.7763 | lr 1.000 | 331225 tok/s | 99ms
+step   30 | loss 6.9443 | lr 1.000 | 332532 tok/s | 99ms
+step   40 | loss 6.4091 | lr 1.000 | 331161 tok/s | 99ms
+step   50 | loss 6.3314 | lr 1.000 | 331626 tok/s | 99ms
+step   60 | loss 6.6687 | lr 1.000 | 330867 tok/s | 99ms
+step   70 | loss 6.3566 | lr 1.000 | 332464 tok/s | 99ms
+step   80 | loss 6.1503 | lr 1.000 | 330255 tok/s | 99ms
+step   90 | loss 6.0476 | lr 1.000 | 330473 tok/s | 99ms
+step  100 | loss 6.1307 | lr 0.850 | 330165 tok/s | 99ms
+step  110 | loss 6.1763 | lr 0.700 | 330355 tok/s | 99ms
+step  120 | loss 5.4945 | lr 0.550 | 331805 tok/s | 99ms
+  >>> val_loss 6.0060 at step 125 (42s elapsed)
+step  130 | loss 5.9924 | lr 0.400 | 330694 tok/s | 99ms
+step  140 | loss 5.8145 | lr 0.250 | 331311 tok/s | 99ms
+step  149 | loss 5.9759 | lr 0.115 | 331356 tok/s | 99ms
+final val_loss: 5.8685 | total time: 45.4s

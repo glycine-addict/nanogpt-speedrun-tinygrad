@@ -1,0 +1,33 @@
+tinygrad nanogpt speedrun | device=CUDA
+model params: 152.8M
+param groups: embed=1 head=1 muon=42 nonmat=59
+loading training data...
+  1.00B training tokens
+precomputing training batches...
+  500 batches
+loading validation data...
+  100.0M validation tokens
+  320 val batches
+
+starting training for 500 steps...
+step    0 | loss 10.8281 | lr 1.000 | 1092 tok/s | 30013ms
+step   10 | loss 7.6743 | lr 1.000 | 5712 tok/s | 5737ms
+step   20 | loss 6.7808 | lr 1.000 | 5716 tok/s | 5733ms
+step   30 | loss 6.9458 | lr 1.000 | 5740 tok/s | 5708ms
+step   40 | loss 6.4089 | lr 1.000 | 5745 tok/s | 5704ms
+step   50 | loss 6.3318 | lr 1.000 | 5740 tok/s | 5709ms
+step   60 | loss 6.6736 | lr 1.000 | 5715 tok/s | 5734ms
+step   70 | loss 6.3599 | lr 1.000 | 5714 tok/s | 5735ms
+step   80 | loss 6.1508 | lr 1.000 | 5736 tok/s | 5713ms
+step   90 | loss 6.0499 | lr 1.000 | 5741 tok/s | 5708ms
+step  100 | loss 6.1320 | lr 1.000 | 5738 tok/s | 5711ms
+step  110 | loss 6.1787 | lr 1.000 | 5741 tok/s | 5707ms
+step  120 | loss 5.5037 | lr 1.000 | 5744 tok/s | 5705ms
+  >>> val_loss 5.9822 at step 125 (1255s elapsed)
+step  130 | loss 6.0076 | lr 1.000 | 5742 tok/s | 5707ms
+step  140 | loss 5.8058 | lr 1.000 | 5744 tok/s | 5705ms
+step  150 | loss 5.6266 | lr 1.000 | 5742 tok/s | 5707ms
+step  160 | loss 5.7320 | lr 1.000 | 5743 tok/s | 5705ms
+step  170 | loss 5.6941 | lr 1.000 | 5746 tok/s | 5703ms
+step  180 | loss 5.7748 | lr 1.000 | 5727 tok/s | 5722ms
+step  190 | loss 5.6100 | lr 1.000 | 5731 tok/s | 5718ms

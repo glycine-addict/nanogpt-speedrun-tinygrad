@@ -1,0 +1,5 @@
+fineweb10B/
+__pycache__/
+*.pyc
+.venv/
+tinygrad/
